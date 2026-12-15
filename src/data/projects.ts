@@ -11,7 +11,7 @@ export const projects: Project[] = [
     details:
       "A Magic Leap 2 reaction-training simulator for lacrosse goalies, built as my senior capstone at Villanova. A virtual shooter fires on-target shots at random points in the corners of a virtual goal, and the goalie saves them with their real stick, which has the Magic Leap 2 controller mounted on it. The virtual floor lines up with the real floor, so shots arrive where a real shot would.\n\nBuilt in Unity 6 and C# on the Magic Leap Unity SDK, integrating 5+ real-time components (head and controller tracking, the animated shooter, ball flight, save detection, and voice and controller input). The real-time pipeline was optimized to 20 ms end-to-end latency so the simulation matches true game speed. After each session the headset shows where every shot went and which ones got past, and saves the results to that player's history.",
     github: "https://github.com/xrlacrosse-nova/NovaXRLacrosse",
-    live: "https://nguillet23.github.io/xrlacrosse-website/",
+    dashboard: "https://nguillet23.github.io/xrlacrosse-website/",
   },
   {
     num: "002",
