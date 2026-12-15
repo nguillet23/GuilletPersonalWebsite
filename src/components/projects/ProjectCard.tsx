@@ -39,6 +39,17 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
             <Tag key={tag} label={tag} />
           ))}
         </div>
+        {project.dashboard && (
+          <a
+            href={project.dashboard}
+            target="_blank"
+            rel="noreferrer"
+            className={styles.dashboard}
+            onClick={(e) => e.stopPropagation()}
+          >
+            Open Dashboard ↗
+          </a>
+        )}
         <div className={styles.actions}>
           <button
             className={styles.viewDetails}

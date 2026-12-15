@@ -58,14 +58,14 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
             </p>
           ))}
           <div className={styles.links}>
-            {project.github && (
-              <Button href={project.github} target="_blank" rel="noreferrer">
-                GitHub ↗
+            {project.dashboard && (
+              <Button href={project.dashboard} target="_blank" rel="noreferrer">
+                Open Dashboard ↗
               </Button>
             )}
-            {project.dashboard && (
-              <Button variant="ghost" href={project.dashboard} target="_blank" rel="noreferrer">
-                Dashboard ↗
+            {project.github && (
+              <Button variant="ghost" href={project.github} target="_blank" rel="noreferrer">
+                GitHub ↗
               </Button>
             )}
             {project.live && (

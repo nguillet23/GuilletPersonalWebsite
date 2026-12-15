@@ -11,7 +11,14 @@ interface ProjectImageProps {
 /** A project's image, or a styled placeholder for private projects that have none. */
 export function ProjectImage({ project, className }: ProjectImageProps) {
   if (project.image) {
-    return <img className={className} src={asset(project.image)} alt={project.title} />;
+    return (
+      <img
+        className={className}
+        src={asset(project.image)}
+        alt={project.title}
+        style={project.imagePosition ? { objectPosition: project.imagePosition } : undefined}
+      />
+    );
   }
 
   return (
