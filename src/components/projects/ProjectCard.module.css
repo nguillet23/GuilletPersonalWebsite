@@ -83,17 +83,21 @@
   gap: 0.75rem;
 }
 
-.dashboard {
+.buttons {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: auto;
+  margin-bottom: 1rem;
+}
+
+.linkBtn {
+  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: auto;
-  margin-bottom: 1rem;
   padding: 0.8rem 1rem;
   border-radius: 999px;
   border: 1px solid var(--accent);
-  background: var(--accent);
-  color: #0c0c0e;
   font-family: var(--mono);
   font-size: 0.8rem;
   font-weight: 500;
@@ -101,6 +105,16 @@
   text-transform: uppercase;
   text-decoration: none;
   transition: all 0.2s;
+}
+
+.dashboard {
+  background: var(--accent);
+  color: #0c0c0e;
+}
+
+.github {
+  background: transparent;
+  color: var(--accent);
 }
 
 .viewDetails {
@@ -120,30 +134,19 @@
   padding: 0;
 }
 
-.ghLink {
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
 @media (hover: hover) and (pointer: fine) {
   .dashboard:hover {
     background: transparent;
     color: var(--accent);
   }
 
-  .viewDetails:hover {
-    gap: 0.7rem;
+  .github:hover {
+    background: var(--accent);
+    color: #0c0c0e;
   }
 
-  .ghLink:hover {
-    color: var(--text);
+  .viewDetails:hover {
+    gap: 0.7rem;
   }
 }
 
