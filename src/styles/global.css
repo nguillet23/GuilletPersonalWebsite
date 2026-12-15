@@ -8,6 +8,12 @@
   padding: 0;
 }
 
+/* Side padding: 4rem minimum, grows on wide screens so content stops at 1800px
+   while section backgrounds and borders span the full viewport. */
+:root {
+  --gutter: max(4rem, calc((100% - 1800px) / 2));
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
@@ -53,9 +59,7 @@ button:focus-visible,
 }
 
 section {
-  padding: 7rem 4rem;
-  max-width: 1400px;
-  margin: 0 auto;
+  padding: 7rem var(--gutter);
 }
 
 .section-label {
@@ -93,7 +97,11 @@ h3 {
 }
 
 @media (max-width: 768px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+
   section {
-    padding: 5rem 1.5rem;
+    padding: 5rem var(--gutter);
   }
 }

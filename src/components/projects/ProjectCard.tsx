@@ -39,6 +39,32 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
             <Tag key={tag} label={tag} />
           ))}
         </div>
+        {(project.dashboard || project.github) && (
+          <div className={styles.buttons}>
+            {project.dashboard && (
+              <a
+                href={project.dashboard}
+                target="_blank"
+                rel="noreferrer"
+                className={`${styles.linkBtn} ${styles.dashboard}`}
+                onClick={(e) => e.stopPropagation()}
+              >
+                Dashboard ↗
+              </a>
+            )}
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noreferrer"
+                className={`${styles.linkBtn} ${styles.github}`}
+                onClick={(e) => e.stopPropagation()}
+              >
+                GitHub ↗
+              </a>
+            )}
+          </div>
+        )}
         <div className={styles.actions}>
           <button
             className={styles.viewDetails}
@@ -49,17 +75,6 @@ export function ProjectCard({ project, onSelect }: ProjectCardProps) {
           >
             View Details →
           </button>
-          {project.github && (
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noreferrer"
-              className={styles.ghLink}
-              onClick={(e) => e.stopPropagation()}
-            >
-              GitHub ↗
-            </a>
-          )}
         </div>
       </div>
     </div>
