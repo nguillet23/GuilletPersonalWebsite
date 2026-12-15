@@ -48,4 +48,3 @@ Run `npm run check` before calling any change done.
   refresh on Pages. Don't remove it.
 - `base` in `vite.config.ts` must match the repo name.
 - Never push to `main` directly. Work on a branch and merge via PR; a push to `main` deploys.
-- `updates.md` is a gitignored historical plan for the React rewrite. Leave it alone.
