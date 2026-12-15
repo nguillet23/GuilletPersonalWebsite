@@ -5,6 +5,7 @@ export const projects: Project[] = [
     num: "001",
     title: "XR Lacrosse Goalie Training",
     image: "/Content/Lacrosse.jpg",
+    imagePosition: "50% 85%",
     tags: ["C#", "Unity", "Magic Leap 2", "XR"],
     shortDesc: "A Magic Leap 2 reaction-training simulator for lacrosse goalies.",
     details:

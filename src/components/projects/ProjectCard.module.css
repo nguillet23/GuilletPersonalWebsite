@@ -28,7 +28,7 @@
 
 .image {
   width: 100%;
-  height: 200px;
+  height: 300px;
   object-fit: cover;
   display: block;
   background: var(--surface2);
@@ -152,6 +152,6 @@
 
 @media (max-width: 768px) {
   .image {
-    height: 150px;
+    height: 220px;
   }
 }
